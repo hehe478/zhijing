@@ -1,0 +1,12 @@
+node_modules
+.next
+coverage
+.env
+.env.local
+.env.*.local
+data/*.sqlite
+data/*.sqlite-*
+playwright/.auth/*.json
+dist
+initial_chat_with_chatgpt.txt
+!.env.example
