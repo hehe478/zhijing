@@ -1,12 +1,25 @@
 node_modules
 .next
 coverage
+dist
+
+# Local environment
 .env
 .env.local
 .env.*.local
+!.env.example
+
+# Local runtime data
 data/*.sqlite
 data/*.sqlite-*
 playwright/.auth/*.json
-dist
+
+# Local discussion and debugging artifacts
 initial_chat_with_chatgpt.txt
-!.env.example
+ivy_logs.txt
+*.log
+
+# Local agent/runtime state
+.claude-flow/
+.serena/
+outputs/runtime/
